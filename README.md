@@ -57,7 +57,7 @@ now i want to focus more on the html element and learn mroe about the flex
 
 - I used cloude the free version 
 - it was a great tool for begniners 
-- and it worked well for this project
+- and it worked well for this project.
 
 
 
