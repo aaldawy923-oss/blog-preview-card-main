@@ -1,0 +1,116 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --main-color: hsl(47, 88%, 63%);
+}
+
+@font-face {
+    font-family: "figtree";
+    src: url(assets/fonts/static/Figtree-Medium.ttf);
+    font-weight: 500;
+}
+
+@font-face {
+    font-family: "figtree";
+    src: url(assets/fonts/static/Figtree-ExtraBold.ttf);
+    font-weight: 800;
+}
+
+body {
+    font-family: "figtree", sans-serif;
+}
+
+.container {
+    background-color: var(--main-color);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+
+}
+
+.container .card {
+    background-color: hsl(0, 0%, 100%);
+    max-width: 350px;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 8px 8px 0 hsl(0, 0%, 7%);
+    border: 1px solid hsl(0, 0%, 7%);
+}
+
+.container .card .card-image {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.container .card span {
+    display: block;
+    width: fit-content;
+    color: hsl(0, 0%, 7%);
+    background-color: var(--main-color);
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    font-weight: 800;
+}
+
+.container .card time {
+    display: inline-block;
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.container .card a {
+    text-decoration: none;
+
+
+}
+
+.container .card a:hover h1 {
+    color: var(--main-color);
+}
+
+.container .card a:focus-visible h1 {
+    outline: 3px solid hsl(0, 0%, 42%);
+    outline-offset: 3px;
+}
+
+.container .card h1 {
+    color: hsl(0, 0%, 7%);
+    font-size: 24px;
+    margin: 20px 0;
+    font-weight: 800;
+
+}
+
+.container .card .one {
+    color: hsl(0, 0%, 42%);
+    font-size: 15px;
+    margin-bottom: 30px;
+}
+
+
+.container .card .author {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+
+}
+
+.container .card .author img {
+    border-radius: 50%;
+    width: 50px;
+}
+
+.container .card .author p {
+
+    color: hsl(0, 0%, 7%);
+    font-weight: 800;
+}
