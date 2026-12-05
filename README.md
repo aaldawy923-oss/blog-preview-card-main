@@ -32,7 +32,7 @@ Users should be able to:
 ### Links
 
 - Solution URL: [[https://github.com/aaldawy923-oss/blog-preview-card-main]
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Live Site URL: [https://aaldawy923-oss.github.io/blog-preview-card-main/]
 
 
 ### Built with
@@ -41,7 +41,6 @@ Users should be able to:
 - CSS custom properties
 - Flexbox
 - Mobile-first workflow
-- [Styled Components](https://styled-components.com/) - For styles
 
 
 ### What I learned
